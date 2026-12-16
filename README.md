@@ -12,9 +12,9 @@ I build tools that help operations teams answer practical questions. At FedEx AC
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Supply Planning Portal](https://github.com/varun615242/supplyplanning) | Compares fleet availability, vendor rates and city-level demand so planners can allocate vehicles. | Python, Flask, SQL, JavaScript |
+| [Supply Planning Portal](https://www.linkedin.com/feed/update/urn:li:activity:7365025144299294721/) | Compares fleet availability, vendor rates and city-level demand so planners can allocate vehicles. | Python, Flask, SQL, JavaScript |
 | [Telugu Voice Assistant](https://github.com/varun615242/Voice-First-Telugu-Government-Scheme-Agent) | Helps Telugu speakers explore public welfare schemes through spoken questions and follow-ups. | Speech recognition, conversation memory, text-to-speech |
-| [Credit Score Predictor](https://github.com/varun615242/Cibil-Predictor) | Estimates a credit score category from financial inputs in an educational machine learning project. | Python, pandas, scikit-learn |
+| [Credit & Loan Dashboard](https://github.com/varun615242/Cibil-Predictor) | Visualizes loan payments and estimates loan approval in an educational dashboard. | React, Express, MongoDB, Flask |
 | [Monex Tracker](https://github.com/varun615242/monex-tracker) | Organizes monthly spending into dashboard, transaction and calendar views. | Flutter, Dart |
 
 **Top 5 out of 190+ teams** · My team, Code Titans, presented the Supply Planning Portal at Mahindra Logistics Catapult Techathon 2.0. [Read the project story](https://www.linkedin.com/feed/update/urn:li:activity:7365025144299294721/)
